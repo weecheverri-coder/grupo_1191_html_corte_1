@@ -1,0 +1,166 @@
+*{
+     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: arial;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    background:pink;
+    color:black;
+    padding: 20px 40px;
+}
+
+.menu{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.productos{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap: 50px;
+padding: 50px;
+background-color:aliceblue;
+justify-items:center;
+}
+
+
+.card1{
+    color:black;
+    margin: 10px;
+    padding: 20px;
+    background-color:beige;
+    border-radius: 15px;
+    width:200px;
+    height:200px;
+    display:flex;
+    flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.card1{
+    color:black;
+    margin: 10px;
+    padding: 20px;
+    background-color:beige;
+    border-radius: 15px;
+    width:200px;
+    height:200px;
+    display:flex;
+    flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.card2{
+    color:black;
+    margin: 10px;
+    padding: 20px;
+    background-color:beige;
+    border-radius: 15px;
+    width:200px;
+    height:200px;
+    display:flex;
+    flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.card3{
+    color:black;
+    margin: 10px;
+    padding: 20px;
+    background-color:beige;
+    border-radius: 15px;
+    width:200px;
+    height:200px;
+    display:flex;
+    flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.card4{
+    color:black;
+    margin: 10px;
+    padding: 20px;
+    background-color:beige;
+    border-radius: 15px;
+    width:200px;
+    height:200px;
+    display:flex;
+    flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.card5{
+    color:black;
+    margin: 10px;
+    padding: 20px;
+    background-color:beige;
+    border-radius: 15px;
+    width:200px;
+    height:200px;
+    display:flex;
+    flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.card6{
+    color:black;
+    margin: 10px;
+    padding: 20px;
+    background-color:beige;
+    border-radius: 15px;
+    width:200px;
+    height:200px;
+    display:flex;
+    flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.card7{
+    color:black;
+    margin: 10px;
+    padding: 20px;
+    background-color:beige;
+    border-radius: 15px;
+    width:200px;
+    height:200px;
+    display:flex;
+    flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.card8{
+    color:black;
+    margin: 10px;
+    padding: 20px;
+    background-color:beige;
+    border-radius: 15px;
+    width:200px;
+    height:200px;
+    display:flex;
+    flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.footer{
+background:pink;
+color:black;
+text-align:center;
+padding:20px;
+margin-top:0px;
+width: 100%;
+}
